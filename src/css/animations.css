@@ -1,0 +1,13 @@
+.reveal-target {
+  will-change: transform, opacity;
+}
+
+.project-card, .skill-category {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-target, .project-card, .skill-category {
+    will-change: auto;
+  }
+}
